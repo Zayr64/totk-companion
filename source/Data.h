@@ -6,7 +6,7 @@
 
 #include "ObjectTypes.h"
 
-// What the map shows, from romfs:/map_data.json (made and checked by tools/zayr_dados.py).
+// What the map shows, from romfs:/map_data.json (made and checked by tools/fix_map_data.py).
 namespace Data
 {
     struct Point

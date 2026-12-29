@@ -99,7 +99,7 @@ With devkitPro and `switch-mesa switch-glad switch-glm switch-freetype`: `make`.
   `node gen_chests.js <folder with the game's files> chests.txt`, and the same for `gen_quests.js`, `gen_armor.js`, `gen_level.js`
   and `gen_recipes.js`; `gen_places.js` takes two names, `places.txt` and `materials.txt`. `icons.js` and `icons.cpp` make `icons/`.
   `map_hd.sh` makes `map-hd/`; `regions.cpp` and then `gen_regions.js`, `regions.txt`.
-- `tools/zayr_dados.py`: the corrections to the data of `romfs/map_data.json`.
+- `tools/fix_map_data.py`: the corrections to the data of `romfs/map_data.json`.
 
 ## Credits
 
