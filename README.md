@@ -36,6 +36,15 @@ Companion, a fork of [lud99/botw-unexplored](https://github.com/lud99/botw-unexp
 
 \* From files on the SD card, made from your own copy of the game by `tools/data/`: they are not in this repository.
 
+## Installing
+
+1. Get `totk-companion.nro`: build it (see Building), or take it from the last run of the Build workflow in the Actions tab.
+2. Copy it to `sdmc:/switch/totk-companion/totk-companion.nro`.
+3. Open it from the homebrew menu.
+
+What is marked with \* above needs the files made by `tools/data/`, in the same folder. Without them the app opens and shows
+the rest.
+
 ## Buttons
 
 The bar at the bottom shows what each button does in the current screen.
@@ -104,3 +113,11 @@ With devkitPro and `switch-mesa switch-glad switch-glm switch-freetype`: `make`.
   weapons, and where it keeps its flags in memory
 - [shin2344234/totk-cook-helper](https://github.com/shin2344234/totk-cook-helper): the rules of the cooking
 - [nothings/stb](https://github.com/nothings/stb), [nlohmann/json](https://github.com/nlohmann/json)
+
+## License
+
+TotK Unexplored and BotW Unexplored were published without a license, and this app has code, data and icons from them, so it
+does not give one either. stb and nlohmann/json keep their own licenses, in their files.
+
+The pictures of the map and the names of places come from the game and belong to Nintendo. This project has no connection with
+Nintendo.
